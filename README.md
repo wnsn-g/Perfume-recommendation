@@ -154,4 +154,3 @@ python app.py
 | `plan.md` | 기획 배경, 설계, 실측 결과 |
 | `colab.md` | Google Colab에서 실행하는 방법 |
 | `SILLAGE_UI_VERIFICATION.md` | 웹 UI 구현·검증 기록 |
-| `*.pptx` | 기획·중간·최종 발표자료 |
